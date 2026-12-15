@@ -1,0 +1,589 @@
+/* =========================
+   CSS RESET
+========================= */
+@font-face {
+  font-family: "Lora-Regular";
+  src: url("fonts/static/Lora-Regular.ttf");
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   GENERAL STYLES
+========================= */
+body {
+  font-family: "Lora-Regular";
+  background-color: beige;
+  color: #333;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+.top-header {
+  background-color: beige;
+  padding: 5px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* .logo {
+  max-width: 100%;
+  height: auto;
+  width: 300px;
+} */
+
+.header-name {
+  margin-top: auto;
+  margin-bottom: auto;
+  font-family: "MonteCarlo", cursive;
+  font-size: 30px;
+  color: #89986D;
+  z-index: 1;
+}
+
+/* .header-banner {
+  max-width: 100%;
+  height: auto;
+  position: absolute;
+  z-index: 0;
+  bottom: 500px;
+} */
+
+/* =========================
+   NAVBAR 
+========================= */
+.navbar {
+  background-color: #C5D89D;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  font-weight: bold;
+  justify-content: center;
+}
+
+.nav-links li a {
+  display: block;
+  padding: 16px 7px;
+  color: #000;
+  text-transform: uppercase;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  background-color: #89986D;
+}
+
+/* =========================
+   MAIN / BLOG GRID
+========================= */
+.main-content {
+  padding: 30px 0;
+}
+
+.blog-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.blog-card {
+  background: #C5D89D;
+  border: 1px solid #d4d4d4;
+  padding: 20px;
+  flex: 1 1 calc(33.333% - 20px);
+  min-width: 280px;
+}
+
+.blog-card img {
+  height: 250px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.blog-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.post-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  color: #666;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+  margin-bottom: 10px;
+}
+
+.blog-card p {
+  margin-bottom: 10px;
+}
+
+.read-more {
+  color: #000;
+  font-weight: bold;
+  font-family: "MonteCarlo", cursive;
+  font-size: larger;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+.about-section {
+  background: beige;
+  padding: 50px 0;
+}
+
+.about-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.about-image {
+  flex: 1 1 400px;
+}
+
+.about-image img {
+  border: 1px solid #ccc;
+  padding: 5px;
+  background: #C5D89D;
+}
+
+.about-text {
+  flex: 1 1 500px;
+}
+
+.about-text h2 {
+  color: #89986D;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+}
+
+
+/* =========================
+   REVIEWS PAGE MAIN SECTION
+========================= */
+.reviews-page {
+  padding: 40px 0;
+}
+
+.restaurant-review {
+  background-color: #C5D89D;
+  border: 1px solid #d4d4d4;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.review-header h2 {
+  font-size: 2rem;
+  color: #000;
+}
+
+.review-score {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #333333;
+  background-color: #C5D89D;
+  padding: 8px 14px;
+  border: 1px solid #89986D;
+}
+
+.review-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.review-gallery img {
+  flex: 1 1 calc(25% - 15px);
+  min-width: 220px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid #cccccc;
+  background-color: #dddddd;
+}
+
+.review-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.review-text p {
+  font-size: 1rem;
+  color: #444444;
+  line-height: 1.8;
+}
+.top{
+  background-color: #89986D;
+  cursor: pointer;
+  font-size: 25px;
+  border: 1px solid beige;
+  padding: 7px 14px;
+  border-radius: 45px;
+  color: beige;
+  position: fixed;
+  bottom: 10px;
+  right: 10px
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 991px) {
+  .restaurant-review {
+    padding: 20px;
+  }
+
+  .review-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .review-gallery img {
+    flex: 1 1 calc(50% - 15px);
+    min-width: 200px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 767px) {
+  .reviews-page {
+    padding: 30px 0;
+  }
+
+  .restaurant-review {
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+
+  .review-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .review-header h2 {
+    font-size: 1.4rem;
+  }
+
+  .review-score {
+    font-size: 1rem;
+    padding: 6px 12px;
+  }
+
+  .review-gallery {
+    flex-direction: column;
+  }
+
+  .review-gallery img {
+    width: 100%;
+    min-width: unset;
+    flex: 1 1 100%;
+  }
+
+  .review-text p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+}
+
+
+
+/* =========================
+   TOP REVIEWS PAGE
+========================= */
+.top-reviews-page {
+  padding: 40px 0;
+}
+
+/* Page Title */
+.page-title-section {
+  margin-bottom: 40px;
+}
+
+.page-title-section h1 {
+  font-size: 2.5rem;
+  color: #89986D;
+  margin-bottom: 10px;
+}
+
+.page-title-section p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* =========================
+   REVIEW CARD
+========================= */
+.top-review-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  background-color: #C5D89D;
+  border: 1px solid #d4d4d4;
+  padding: 25px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* Rank badge */
+.top-review-rank {
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  background-color: #89986D;
+  color: #ffffff;
+  padding: 5px 8px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Image */
+.top-review-image {
+  flex: 1 1 300px;
+}
+
+.top-review-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  background-color: #ddd;
+}
+
+/* Content */
+.top-review-content {
+  flex: 1 1 400px;
+}
+
+.top-review-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.top-review-score {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2e97d1;
+  margin-bottom: 15px;
+}
+
+.top-review-content p {
+  margin-bottom: 12px;
+  line-height: 1.7;
+  color: #000;
+}
+
+/* =========================
+   TABLET (≤ 991px)
+========================= */
+@media (max-width: 991px) {
+  .top-review-card {
+    flex-direction: column;
+  }
+
+  .top-review-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .page-title-section h1 {
+    font-size: 2rem;
+  }
+}
+
+/* =========================
+   MOBILE (≤ 767px)
+========================= */
+@media (max-width: 767px) {
+  .top-reviews-page {
+    padding: 30px 0;
+  }
+
+  .page-title-section h1 {
+    font-size: 1.7rem;
+  }
+
+  .top-review-card {
+    padding: 16px;
+  }
+
+  .top-review-rank {
+    font-size: 1rem;
+    padding: 6px 10px;
+  }
+
+  .top-review-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .top-review-score {
+    font-size: 1rem;
+  }
+
+  .top-review-content p {
+    font-size: 0.95rem;
+  }
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+.site-footer {
+  background: linear-gradient(135deg, #C5D89D, #89986D);
+  color: #fff;
+  padding: 50px 0 30px;
+  text-align: center;
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: space-around;
+  border: 2px solid rgba(255,255,255,0.3);
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.footer-icons a {
+  font-size: 22px;
+  color: white;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.footer-icons a:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.footer-projects p {
+  margin-bottom: 10px;
+}
+
+.project-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.project-buttons a {
+  border: 2px solid white;
+  padding: 8px 18px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.project-buttons a:hover {
+  background: white;
+  color: #2e97d1;
+}
+
+.footer-bottom h3 {
+  margin-bottom: 8px;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* =========================
+   TABLET (≤ 991px)
+========================= */
+@media (max-width: 991px) {
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .blog-card {
+    flex: 1 1 calc(50% - 20px);
+  }
+
+  .about-content {
+    flex-direction: column;
+  }
+  .header-content {
+    align-items: center;
+  }
+}
+
+/* =========================
+   MOBILE (≤ 767px)
+========================= */
+@media (max-width: 767px) {
+
+  .nav-links {
+    flex-direction: row;
+  }
+
+  .blog-card {
+    flex: 1 1 100%;
+  }
+
+  .footer-icons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .project-buttons {
+    flex-direction: row;
+  }
+  
+}
